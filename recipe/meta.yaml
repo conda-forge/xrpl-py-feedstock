@@ -1,5 +1,5 @@
 {% set name = "xrpl-py" %}
-{% set version = "5.2.0" %}
+{% set version = "5.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/XRPLF/xrpl-py/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: a5c0f786e78dcf4de818089937b8d9b1868cd6e539beec80fb595687197378d2
+  sha256: 64dde4f20b21b58b2bae59f636b004150968adb56917c895b5f7e967437280d5
 
 build:
   noarch: python
