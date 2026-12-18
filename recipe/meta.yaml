@@ -1,5 +1,5 @@
 {% set name = "xrpl-py" %}
-{% set version = "5.2.0" %}
+{% set version = "5.2.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/XRPLF/xrpl-py/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: a5c0f786e78dcf4de818089937b8d9b1868cd6e539beec80fb595687197378d2
+  sha256: 1e2647351581eeebff6276a40fe96bdc92f412d60be6cf05f5e97ca79a22eb89
 
 build:
   noarch: python
@@ -23,7 +23,7 @@ requirements:
     - base58 >=2.1.0,<3
     - ECPy >=1.2.5,<2
     - httpx >=0.18.1,<0.25.0
-    - websockets >=15,<16
+    - websockets <17.0.0,>=16.1.1
     - deprecated >=1.2.13,<2
     - types-Deprecated >=1.2.9,<2
     - pycryptodome >=3.16.0,<4
